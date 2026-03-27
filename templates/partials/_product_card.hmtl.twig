@@ -1,0 +1,9 @@
+<div class="product-card">
+    <img src="{{ asset('images/products/' ~ product.image) }}" alt="{{ product.nom }}" class="product-image">
+
+    <h3 class="product-title">{{ product.nom }}</h3>
+
+    <p class="product-price">{{ product.prix }} €</p>
+
+    <span class="product-category">{{ product.categorie.interface }}</span>
+</div>

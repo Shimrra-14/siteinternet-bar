@@ -1,0 +1,8 @@
+{# templates/admin_event/_delete_form.html.twig #}
+<form method="post"
+      action="{{ path('app_admin_video_delete', {id: video.id}) }}"
+      onsubmit="return confirm('Confirmer la suppression de l\'évènement ?');"
+      class="d-inline">
+    <input type="hidden" name="_token" value="{{ csrf_token('delete' ~ video.id) }}">
+    <button class="btn btn-danger align-middle">Supprimer</button>
+</form>

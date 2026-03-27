@@ -1,0 +1,932 @@
+@media (max-width: 767.98px) {
+
+.title-r {
+        text-align: center;
+        font-size: 32px;
+        text-align: center;
+    }
+
+.title-c,
+  .title-d {
+    margin: 0;
+    text-align: center;
+  }
+
+.title-c {
+    text-align: center;
+    font-size: 28px;
+    font-family: "Dancing Script", sans-serif;
+}
+.title-d {
+    margin: 0;
+    text-align: center;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+}
+
+.calendar-selector {
+    text-align: center;
+    margin: 30px 0;
+    }
+    .calendar-selector button {
+      margin: 10px;
+      padding: 15px 25px;
+      font-size: 16px;
+      cursor: pointer;
+      border: none;
+      background-color: #333;
+      color: white;
+      border-radius: 8px;
+    }
+    .calendar-frame {
+      display: none;
+      width: 100%;
+      max-width: 800px;
+      height: 300px;
+      margin: 30px auto;
+      border: none;
+        border-radius: 8px;    /* coins arrondis */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15); /* ombre douce */
+    }
+
+
+
+.emote-container-2 {
+  display: flex;
+  justify-content: center; /* pour centrer horizontalement */
+  gap: 10px;
+  margin-top: 60px;
+}
+
+.emote-1, .emote-2, .emote-3, .emote-4 {
+  display: flex;
+  flex-direction: column;
+}
+
+.material-symbols-outlined.icon-emote-1 {
+  font-size: 20px;
+  padding: 10px;
+  border-radius: 50px;
+  border: 3px solid var(--text-color);
+}
+
+
+.emote-p {
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+}
+
+
+  .icon-emote {
+  font-size: 18px;
+  padding: 10px;
+  border-radius: 50px;
+  border: 4px solid #fafafa;
+}
+
+.separator {
+  display: flex;
+  position: relative;
+  top: 15px;
+  width: 10%;
+  border-top: 3px dotted #999;
+}
+
+
+
+
+
+.container-global-reserv {
+     position: relative;
+  display: flex;
+  justify-content: center; /* centre horizontalement */
+  align-items: center;     /* centre verticalement */
+}
+
+.small-container-reserv {
+    position: relative;
+    width: 350px;
+    height: 270px;
+  
+}
+
+.image-wrapper-reserv {
+  position: absolute;
+  width: 100%;
+  width: 205px;
+  height: 145px;
+  left: 0px;
+  bottom: 95px;
+}
+
+.image-wrapper-reserv img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+  z-index: 1;
+  position: relative;
+}
+
+.triangle-r .triangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-top: 50px solid #1a1a1a;  /* triangle noir en haut */
+  border-right: 50px solid transparent;
+  z-index: 2;
+}
+
+.page-section-reserv {
+  position: absolute;
+  width: 100%;
+  max-width: 195px;
+  height: 135px;
+  background-color: white;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  bottom: 0px;
+  right: 0px;
+  z-index: 10;
+
+}
+
+.text-section-reserv {
+    padding: 0px 20px 0px 20px ;
+}
+
+
+.offre-r {
+  font-family: "Dancing Script", sans-serif;
+  font-size: 15px;
+  text-align: start;
+}
+
+.p-happy {
+  font-family: "Poppins", sans-serif;
+  font-size: 7px;
+  text-align: start;
+}
+
+
+
+.container-about {
+    text-align: center;
+}
+
+.emote-container-3 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* espace entre les lignes */
+}
+
+.emote-6, .emote-7 {
+    display: flex;
+    flex-direction: column; /* on empile verticalement */
+    align-items: center;
+}
+
+.emote-main-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.icon-emote-6 {
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.emote-a {
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0; /* enlève les marges par défaut */
+}
+
+.emote-a1 {
+    font-size: 12px;
+    color: gray;
+    text-align: center;
+    width: 100%; /* occupe toute la largeur pour centrer */
+    margin: 5px 0 0 0;
+}
+
+
+
+.container-global-h {
+    margin-top: 50px;
+     position: relative;
+  display: flex;
+  justify-content: center; /* centre horizontalement */
+  align-items: center;     /* centre verticalement */
+}
+
+.small-container-h {
+    position: relative;
+    width: 350px;
+    height: 270px;
+  
+}
+
+.image-wrapper-horaire {
+  position: absolute;
+  width: 240px;
+  height: 180px;
+  right: 0px;
+  bottom: 95px;
+}
+
+.image-wrapper-horaire img {
+  width: 100%;
+  height: 100%; 
+  object-fit: cover;
+  display: block;
+  z-index: 1;
+  position: relative;
+}
+
+.triangle-h .triangle {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-top: 50px solid #1a1a1a;
+    border-left: 50px solid transparent;
+    z-index: 2;
+}
+
+.page-section-h {
+  position: absolute;
+  width: 100%;
+  max-width: 195px;
+  height: 180px;
+  background-color: white;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  bottom: 0px;
+  left: 0px;
+  z-index: 10;
+
+}
+
+.text-section-h {
+    padding: 0px 20px 0px 20px ;
+}
+
+.horaire {
+  text-align: center; /* centre le titre */
+  margin-bottom: 10px;
+  font-size: 12px;
+}
+
+.p-horaire {
+  display: flex;
+  justify-content: space-between; /* sépare le jour et l'heure */
+  align-items: center;
+  margin: 3px 0;
+
+}
+
+.p-h, .p-h1 {
+  font-size: 10px;
+  margin: 0; /* supprime marges par défaut */
+}
+
+.p-h {
+  font-weight: bold;
+}
+
+.p-h1 {
+  color: #555;
+}
+
+
+
+
+.product-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.product-wrapper h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.product-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 20px;
+    grid-auto-flow: dense; /* 🔥 remplit les trous automatiquement */
+}
+.product-slide {
+    width: 100%;
+}
+
+.product-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    opacity: 1;
+    transform: scale(1);
+}
+
+/* Disparition fluide */
+.product-card.hiding {
+    opacity: 0;
+    transform: scale(0.8);
+    /* ❌ supprime position:absolute */
+}
+
+/* Totalement caché */
+.product-card.hidden {
+    display: none; /* après transition, supprime l’espace */
+}
+
+/* Apparition fluide */
+.product-card.showing {
+    opacity: 0;
+    transform: scale(1.1);
+}
+.product-card.showing-active {
+    opacity: 1;
+    transform: scale(1);
+}
+
+
+
+
+.product-image {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+/* Conteneur pour titre + prix */
+.product-text {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}
+
+.product-title {
+    font-size: 12px;
+    font-weight: bold;
+    margin: 0px 5px;
+}
+
+.product-price {
+    font-size: 12px;
+    font-weight: bold;
+    color: #e67e22;
+    margin: 0px 5px;
+}
+
+.product-category {
+    font-size: 10px;
+    color: #777;
+    margin: 0px 5px;
+    margin-bottom: 5px;
+}
+
+
+.filter-menu {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+  background: #0D1518;
+    padding: 8px 15px;
+    border: 1px solid #E3C08D;
+    border-radius: 100px;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+    color: #67792D;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background: #e67e22;
+    color: white;
+    border-color: #e67e22;
+}
+.btn-show {
+  cursor:pointer; 
+  text-decoration: underline; 
+  color: #67792D;
+  background:#0D1518;
+  border: none;
+  font-family: 'Montserrat', sans-serif;
+}
+}
+
+
+/* Desktop : 768px et plus */
+@media (min-width: 768px) {
+
+    .title-r {
+        text-align: center;
+        font-size: 48px; /* plus grand que mobile */
+    }
+
+    .title-c,
+    .title-d {
+        margin: 0;
+        text-align: center;
+    }
+
+    .title-c {
+        font-size: 36px;
+        font-family: "Dancing Script", sans-serif;
+    }
+
+    .title-d {
+        font-size: 18px;
+        font-family: "Poppins", sans-serif;
+    }
+
+    .calendar-selector {
+        text-align: center;
+        margin: 40px 0;
+    }
+
+    .calendar-selector button {
+        margin: 5px 10px;
+        padding: 12px 20px;
+        font-size: 18px;
+        border-radius: 10px; /* un peu plus gros sur desktop */
+    }
+
+    .calendar-frame {
+        display: none;
+        width: 100%;
+        max-width: 1200px;
+        height: 700px;
+        margin: 40px auto;
+        border-radius: 12px;    /* coins arrondis un peu plus grands */
+        box-shadow: 0 6px 20px rgba(0,0,0,0.2); /* ombre un peu plus marquée */
+    }
+
+
+    .emote-container-2 {
+    display: flex;
+    justify-content: center; /* pour centrer horizontalement */
+    gap: 40px;                 /* plus d’espace entre les items */
+    margin-top: 100px;         /* un peu plus de respiration */
+  }
+
+  .emote-1, .emote-2, .emote-3, .emote-4 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  }
+
+  .material-symbols-outlined.icon-emote-1,
+  .icon-emote {
+    font-size: 32px;           /* icônes plus grandes */
+    padding: 15px;
+    border-radius: 50%;
+    border: 4px solid var(--text-color);         /* bordure un peu plus épaisse */
+  }
+
+  .emote-p {
+    font-size: 16px;           /* texte plus grand sur desktop */
+  }
+
+  .separator {
+  display: flex;
+  position: relative;
+  top: 45px;
+  width: 20%;
+  border-top: 3px dotted #999;
+  }
+
+
+.container-global-reserv {
+    position: relative;
+    display: flex;
+    justify-content: center; /* centre horizontalement */
+    align-items: center;     /* centre verticalement */
+}
+
+.small-container-reserv {
+    position: relative;
+    width: 1200px;   /* plus grand sur desktop */
+    height: 650px;
+    overflow: hidden; /* cache ce qui dépasse */
+}
+
+.image-wrapper-reserv {
+    position: absolute;
+  max-width: 690px;  /* largeur max souhaitée */
+  max-height: 560px; /* hauteur max souhaitée */
+  width: 100%;       /* prend 100% de l'espace dispo */
+    left: 0px;
+    bottom: 120px;  /* image plus haute */
+}
+
+.image-wrapper-reserv img {
+ width: 100%;
+  height: 100%;
+  object-fit: cover; /* zoom / recadre pour remplir */
+   display: block;
+    z-index: 1;
+    position: relative;
+}
+
+.triangle-r .triangle {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-top: 70px solid #1a1a1a;  /* triangle plus grand */
+    border-right: 70px solid transparent;
+    z-index: 2;
+}
+
+.page-section-reserv {
+    position: absolute;
+    width: 100%;
+    max-width: 590px;  /* élargit la box de texte */
+    height: 385px;
+    background-color: white;
+    box-sizing: border-box;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    border-radius: 12px;
+    bottom: 0px;
+    right: 0px;
+    z-index: 10;
+}
+
+.text-section-reserv {
+    padding: 10px 25px 0px 25px;
+}
+
+.offre-r {
+    font-family: "Dancing Script", sans-serif;
+    font-size: 35px;  /* texte plus grand */
+    text-align: start;
+    color: var(--text-color-1);
+}
+
+.p-happy {
+    font-family: "Poppins", sans-serif;
+    font-size: 18px; /* texte lisible */
+    text-align: start;
+    color: #1a1a1a;
+}
+
+
+
+/* Container global à deux colonnes */
+    .desktop-two-columns {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 24px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 130px;
+    }
+
+    /* Colonne gauche - Emotes */
+    .container-about {
+        text-align: center;
+    }
+
+    .emote-container-8 {
+      display:flex;
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    /* Colonne gauche - Emotes */
+    .container-about {
+        text-align: center;
+    }
+
+    .emote-container-8 {
+        flex-direction: column;
+        gap: 40px;
+        margin-top: 60px;
+    }
+
+.emote-6, .emote-7 {
+    display: flex;
+    flex-direction: column;
+}
+
+.emote-main-line {
+    display: flex;
+    align-items: center; /* aligne icône avec le bloc texte */
+    gap: 10px;
+}
+
+.icon-emote-6 {
+    font-size: 36px;
+    flex-shrink: 0;
+}
+
+.emote-text-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start; /* important : aligne A1 sous A */
+}
+
+.emote-a {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.emote-a1 {
+    font-size: 14px;
+    color: gray;
+    margin: 0;
+}
+
+.title-a {
+  font-size: 42px;
+  font-family: "Dancing Script", sans-serif;
+}
+
+
+/* ====== COLONNE DROITE : HORAIRE ====== */
+.container-global-h {
+    flex: 1;
+    position: relative;
+}
+
+.small-container-h {
+    position: relative;
+    width: 420px;
+    height: 300px;
+}
+
+/* Image positionnée dans le bloc */
+.image-wrapper-horaire {
+  position: relative;   /* plus besoin d'absolu si tu veux juste une taille fixe */
+  width: 605px;
+  height: 475px;
+  left: 90px;
+  z-index: 1;
+}
+
+.image-wrapper-horaire img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* garde les proportions sans déformer */
+  display: block;
+}
+
+
+/* Triangle décoratif */
+
+.triangle-h .triangle {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-top: 50px solid #1a1a1a;
+    border-left: 50px solid transparent;
+}
+
+/* Carte blanche horaires */
+.page-section-h {
+  position: absolute;
+  width: 367px;       /* taille fixe définie */
+  height: 475px;      /* idem */
+  background: #fff;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(0,0,0,.1);
+  border-radius: 8px;
+  top: 50px;          /* positionne en bas */
+  left: 0;            /* positionne à gauche */
+  z-index: 3;
+}
+
+.text-section-h {
+    padding: 0 20px;
+}
+
+.horaire {
+    text-align: center;
+    margin: 12px 0 10px 0;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: .2px;
+    color: #1a1a1a;
+}
+
+.p-horaire {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 0;
+    color: #1a1a1a;
+}
+
+/* Nouveau triangle en bas à gauche */
+.page-section-h .triangle {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-bottom: 50px solid #1a1a1a; /* couleur du triangle */
+  border-right: 50px solid transparent;
+  z-index: 4;
+}
+
+.p-h,
+.p-h1 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.p-h {
+    font-weight: 700;
+}
+
+.p-h1 {
+    color: #555;
+}
+
+
+
+/* ====== WRAPPER PRODUITS ====== */
+.product-swiper {
+  margin-top: 250px;
+}
+
+.product-title-0 {
+  font-size: 70px;
+  font-family: "Dancing Script", sans-serif;
+  color: var(--text-color);
+  text-align: center;
+}
+
+.product-wrapper {
+  max-width: 1200px;       /* plus large sur desktop */
+  margin:  0 auto;
+  padding: 40px 20px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 colonnes fixes */
+  gap: 32px; /* espace plus large */
+  grid-auto-flow: dense;
+}
+
+.product-wrapper h2 {
+  grid-column: 1 / -1; /* prend toute la largeur */
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+/* ====== SLIDE ====== */
+.product-slide {
+  width: 100%;
+}
+
+/* ====== CARTE PRODUIT ====== */
+.product-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Animations */
+.product-card.hiding {
+  opacity: 0;
+  transform: scale(0.9);
+}
+
+.product-card.hidden {
+  display: none;
+}
+
+.product-card.showing {
+  opacity: 0;
+  transform: scale(1.05);
+}
+
+.product-card.showing-active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ====== IMAGE PRODUIT ====== */
+.product-image {
+  width: 100%;
+  height: 240px;       /* + grande sur desktop */
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+/* ====== TEXTE PRODUIT ====== */
+.product-text {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+}
+
+.product-title {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 0px 5px;
+}
+
+.product-price {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #e67e22;
+  margin: 0px 5px;
+}
+
+.product-category {
+  font-size: 0.85rem;
+  color: #777;
+  margin: 0px 5px;
+  margin-bottom: 5px;
+}
+
+/* ====== MENU FILTRE (DESKTOP) ====== */
+.filter-menu {
+  display: flex;
+  justify-content: center;
+  gap: 20px;                /* plus d’espace entre les boutons */
+  margin-bottom: 40px;      /* plus de marge sous le menu */
+  flex-wrap: wrap;
+  margin-top: 50px;
+}
+
+/* ====== BOUTONS FILTRE ====== */
+.filter-btn {
+  background: #1a1a1a;
+  padding: 12px 24px;       /* boutons plus grands */
+  border: 2px solid #E3C08D;
+  border-radius: 50px;      /* arrondi plus marqué */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #67792D;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;          /* + grand texte (≈16px) */
+  font-weight: 500;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background: #e67e22;
+  color: #fff;
+  border-color: #e67e22;
+  transform: translateY(-2px); /* petit effet levé au hover */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ====== BOUTON SHOW MORE ====== */
+.btn-show {
+  cursor: pointer;
+  text-decoration: underline;
+  color: #67792D;
+  background: #1a1a1a;
+  border: none;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  margin-top: 10px;
+}
+
+
+}
+

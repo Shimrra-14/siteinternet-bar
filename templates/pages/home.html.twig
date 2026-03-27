@@ -1,0 +1,189 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Accueil - Mon Site
+{% endblock %}
+
+{% block stylesheets %}
+	{{ parent() }}
+	<link rel="stylesheet" href="{{ asset('css/home.css') }}">
+	<link href="https://fonts.googleapis.com/css2?family=Caveat&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+{% endblock %}
+
+{% block content %}
+
+	<div class="home-container">
+		<div class="home-left">
+			<h1>Bienvenu au
+				<br><span class="highlight">Carré Bar</span>
+			</h1>
+			<p class="subtitle">Ce bar est ouvert 7j/7 de<br>17h00 à 1h00</p>
+
+<div class="button-controller">
+<a href="tel:0785781883" class="button phone b-carte">
+  <span class="material-icons icon-only">menu_book</span>
+  <span class="text-only">CARTE</span>
+</a>
+<a href="#" class="button reservation">
+  <span class="material-icons icon-only">event</span>
+  <span class="text-only">RÉSERVATION</span>
+</a>
+</div>
+		</div>
+
+		<div class="home-right">
+    <div class="image-wrapper triangle-3">
+			<img src="{{ asset('images/uploads/' ~ images[0].path) }}" alt="Image 0">
+      <div class="triangle"></div>
+      </div>
+    <div class="image-wrapper-h triangle-1">
+      <img src="{{ asset('images/uploads/' ~ images[1].path) }}" alt="Image 1">
+		</div>
+	</div>
+
+  </div>
+
+
+	<div class="end-bar">
+		<p>5 rue d’alger | 07 85 78 18 83 | le.carré-lemans@gmail.com</p>
+	</div>
+
+	<div class="swiper event-swiper">
+		<h2 class="title-evenement">évènement hebdomadaire</h2>
+		<p class="p-evenement">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+		<div class="swiper-wrapper">
+			{% for event in events %}
+				<div class="swiper-slide">
+					{% include 'partials/_event_card.html.twig' with { event: event } %}
+				</div>
+			{% endfor %}
+		</div>
+		<div class="swiper-pagination"></div>
+		<div class="swiper-button-prev"></div>
+		<div class="swiper-button-next"></div>
+	</div>
+
+
+	<div class="page-section">
+		<div class="text-image">
+			<h2 class="t-carte">La carte</h2>
+			<p class="p-carte">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+			<a class="btn-c" href="/">La carte</a>
+		</div>
+	</div>
+
+
+	<div class="container-global-1">
+		<div
+			class="image-container">
+
+      			<!-- Image principale superposée -->
+			<div class="main-image-wrapper">
+				<img src="{{ asset('images/uploads/' ~ images[2].path) }}" alt="Image principale">
+			</div>
+
+			<!-- Nouveau container enfant : petites images -->
+			<div class="small-images-container">
+				<div class="left-column">
+					<div class="image-wrapper triangle-1">
+						<img src="{{ asset('images/uploads/' ~ images[3].path) }}" alt="Image 2">
+						<div class="triangle"></div>
+					</div>
+					<div class="image-wrapper triangle-2">
+						<img src="{{ asset('images/uploads/' ~ images[4].path) }}" alt="Image 3">
+						<div class="triangle"></div>
+					</div>
+				</div>
+
+				<div class="right-column">
+					<div class="image-wrapper triangle-3">
+						<img src="{{ asset('images/uploads/' ~ images[5].path) }}" alt="Image 4">
+						<div class="triangle"></div>
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</div>
+
+<div class="container-global-2">
+	<div class="small-container-2">
+
+		<div class="page-section-2">
+			<div class="text-section">
+				<h3 class="offre">L'offre</h3>
+				<h2 class="happy">Happy hours
+				</h2>
+				<p class="p-happy">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+			</div>
+		</div>
+
+		<div class="image-wrapper-2 triangle-1">
+			<img src="{{ asset('images/uploads/' ~ images[6].path) }}" alt="Image 1">
+			<div class="triangle"></div>
+		</div>
+		</div>
+			</div>
+
+      <div class="container-global-3">
+      <div class="small-container-3">
+  <h2 class="title-v">Nous découvvrir</h2>
+  {% if video and video.videoFile %}
+      <video class="video-d" controls max-width="1200" max-height="500">
+          <source src="{{ asset('images/uploads/videos/' ~ video.videoFile) }}" type="video/mp4">
+          Votre navigateur ne supporte pas la lecture de la vidéo.
+      </video>
+  {% else %}
+      <p>Aucune vidéo disponible.</p>
+  {% endif %}
+
+  </div>
+  </div>
+
+    <div class="container-global-4">
+    <div class="small-container-4">
+				<div class="left-column-4">
+          <h2 class="title-l">Localisation<h2>
+          <h2 class="title-l-2">5 rue d’alger, Le mans 72000</h2>
+          <p class="p-l">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo </p>   
+        <div class="btn-container-4"> 
+          <a class="btn-l" href="/">
+            <span class="material-icons icon-l">event</span>
+            <span class="text-l">contact</span>
+          </a>
+        </div>
+        </div>
+        <div class="right-column-4">
+        <div class="image-wrapper-4 triangle-3">
+        <iframe class="map-l" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1646.388833703008!2d0.19505627497165615!3d48.003017189965156!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e289d0585bfe2d%3A0xaea2d97584bdb90b!2sLe%20carre!5e0!3m2!1sfr!2sfr!4v1753859883209!5m2!1sfr!2sfr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <div class="triangle"></div>
+        </div>
+        </div>
+    </div>
+		</div>
+
+        <div class="container-global-5">
+    <div class="small-container-5">
+      <div class="text-container-5">
+        <h2 class="title-p">Prévention<h2>
+        <p class="p-alcool">L’abus d’alcool est dangereux pour la santé à consommé avec modération.</p>
+      </div>
+    
+<div class="emote-container">
+  <div class="emote-1">
+    <span class="material-symbols-outlined icon-emote">no_drinks</span>
+    <p class="emote-p">Alcool interdit au mineur</p>
+  </div>
+
+<div class="separator"></div>
+
+  <div class="emote-2">
+    <span class="material-symbols-outlined icon-emote">badge</span>
+    <p class="emote-p">Carte d’identité obligatoire</p>
+  </div>
+</div>
+
+
+
+		{% endblock %}

@@ -1,0 +1,8 @@
+<form method="post"
+      action="{{ path('app_admin_product_delete', {id: product.id}) }}"
+      onsubmit="return confirm('Confirmer la suppression de l\'évènement ?');"
+      class="d-inline">
+    <input type="hidden" name="_token" value="{{ csrf_token('delete' ~ product.id) }}">
+    <button class="btn btn-danger align-middle">Supprimer</button>
+</form>
+

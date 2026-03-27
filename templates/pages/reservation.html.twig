@@ -1,0 +1,173 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}
+	Réservation
+{% endblock %}
+
+{% block stylesheets %}
+	{{ parent() }}
+	<link rel="stylesheet" href="{{ asset('css/reservation.css') }}">
+{% endblock %}
+
+{% block content %}
+
+	<div class="reservation-container ">
+		<h1 class="title-r">réservation</h1>
+
+		<div class="calendar-selector">
+			<h2 class="title-c">Calendrier de réservation</h2>
+			<h3>Que souhaitez-vous réserver ?</h3>
+			<button onclick="showCalendar('privatisation')">Privatiser la soirée</button>
+			<button onclick="showCalendar('table')">Réserver une table</button>
+		</div>
+
+		<!-- Colle ici le code iframe de ton Calendly Privatisation -->
+		<iframe id="calendar-privatisation" class="calendar-frame" src="https://calendly.com/melvin-t72000/privatisation-du-carre-bar-pour-une-soiree"></iframe>
+
+		<!-- Colle ici le code iframe de ton Calendly Table -->
+		<iframe id="calendar-table" class="calendar-frame" src="https://calendly.com/melvin-t72000/reservation-d-une-table-au-carre-bar"></iframe>
+
+
+		<div class="container-global-5">
+			<div class="small-container-5">
+				<div class="emote-container-2">
+					<div class="emote-1">
+						<span class="material-symbols-outlined icon-emote-1">no_drinks</span>
+						<p class="emote-p">choose</p>
+					</div>
+
+					<div class="separator"></div>
+
+					<div class="emote-2">
+						<span class="material-symbols-outlined icon-emote-1">badge</span>
+						<p class="emote-p">choose</p>
+					</div>
+
+					<div class="separator"></div>
+
+					<div class="emote-3">
+						<span class="material-symbols-outlined icon-emote-1">badge</span>
+						<p class="emote-p">choose</p>
+					</div>
+
+					<div class="separator"></div>
+
+					<div class="emote-4">
+						<span class="material-symbols-outlined icon-emote-1">badge</span>
+						<p class="emote-p">choose</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<div class="container-global-reserv">
+			<div class="small-container-reserv">
+
+				<div class="image-wrapper-reserv triangle-r">
+					<img src="{{ asset('images/uploads/' ~ images[7].path) }}" alt="Image 1">
+					<div class="triangle"></div>
+				</div>
+            			<div class="page-section-reserv">
+				<div class="text-section-reserv">
+					<h3 class="offre-r">L'offre</h3>
+					<p class="p-happy">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+				</div>
+			</div>
+			</div>
+		</div>
+
+<div class="desktop-two-columns">
+    <!-- Colonne gauche : Emotes -->
+    <div class="container-about">
+        <h2 class="title-a">About</h2>
+        <div class="emote-container-8">
+            <div class="emote-6">
+                <div class="emote-main-line">
+                    <span class="material-symbols-outlined icon-emote-6">no_drinks</span>
+                    <div class="emote-text-wrapper">
+                        <p class="emote-a">0638751272</p>
+                        <p class="emote-a1">telephone</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="emote-7">
+                <div class="emote-main-line">
+                    <span class="material-symbols-outlined icon-emote-6">no_drinks</span>
+                    <div class="emote-text-wrapper">
+                        <p class="emote-a">remy.lecarre.bar@gmail.com</p>
+                        <p class="emote-a1">mail</p>
+                    </div>
+                </div>
+            </div>
+        </div> <!-- fermeture de emote-container-3 -->
+    </div> <!-- fermeture de container-about -->
+
+    <!-- Colonne droite : Horaire -->
+    <div class="container-global-h">
+        <div class="small-container-h">
+            <div class="image-wrapper-horaire triangle-h">
+                <img src="{{ asset('images/uploads/' ~ images[8].path) }}" alt="Image 1">
+                <div class="triangle"></div>
+            </div>
+            <div class="page-section-h">
+                <div class="triangle"></div>
+                <div class="text-section-h">
+                    <h3 class="horaire">Horaire</h3>
+                    <div class="p-horaire"><p class="p-h">Lundi</p><p class="p-h1">: 17h00-1h00 </p></div>
+                    <div class="p-horaire"><p class="p-h">Mardi</p><p class="p-h1">: 17h00-1h00 </p></div>
+                    <div class="p-horaire"><p class="p-h">Mercredi</p><p class="p-h1">: 17h00-1h00 </p></div>
+                    <div class="p-horaire"><p class="p-h">Jeudi</p><p class="p-h1">: 17h00-1h00 </p></div>
+                    <div class="p-horaire"><p class="p-h">Vendredi</p><p class="p-h1">: 17h00-1h00 </p></div>
+                    <div class="p-horaire"><p class="p-h">Samedi</p><p class="p-h1">: 17h00-1h00 </p></div>
+                    <div class="p-horaire"><p class="p-h">Dimanche</p><p class="p-h1">: 17h00-1h00 </p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> <!-- fermeture de desktop-two-columns -->
+
+
+
+<div class="product-swiper">
+    <h2 class="product-title-0">Produits du bar</h2>
+
+    <!-- Menu de filtres -->
+<div class="filter-menu">
+    <button class="filter-btn active" data-category="all">Tous</button>
+
+    {% for category in categories %}
+        <button class="filter-btn" 
+                data-category="{{ category.interface }}" 
+                {% if loop.index > 3 %}style="display: none;"{% endif %}>
+            {{ category.interface }}
+        </button>
+    {% endfor %}
+
+    {% if categories|length > 3 %}
+        <button id="show-more-categories" class="btn btn-show btn-sm">plus</button>
+    {% endif %}
+</div>
+
+
+<div class="product-wrapper">
+    {% for product in products %}
+        <div class="product-slide">
+            <div class="product-card" data-category="{{ product.categorie.interface }}">
+                <img src="{{ asset('images/products/' ~ product.image) }}" alt="{{ product.nom }}" class="product-image">
+                <div class="product-text">
+                    <h3 class="product-title">{{ product.nom }}</h3>
+                    <p class="product-price">{{ product.prix }} €</p>
+                </div>
+                <span class="product-category">{{ product.categorie.interface }}</span>
+            </div>
+        </div>
+    {% endfor %}
+</div>
+    </div>
+</div>
+
+
+
+
+	</div>
+{% endblock %}

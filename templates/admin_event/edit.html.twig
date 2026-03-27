@@ -1,0 +1,55 @@
+{# templates/admin_event/edit.html.twig #}
+{% extends 'base_admin.html.twig' %}
+
+{% block title %}Modifier l'évènement - Admin{% endblock %}
+
+{% block body %}
+<div class="container mt-4">
+    <h1>Modifier l'évènement</h1>
+
+    {% if event.image %}
+        <div class="mb-3">
+            <img src="{{ asset('images/events/' ~ event.image) }}" alt="Image {{ event.nom }}" style="max-height: 120px;">
+        </div>
+    {% endif %}
+
+    {{ form_start(form, {'attr': {'enctype': 'multipart/form-data'}}) }}
+        <div class="mb-3">
+            {{ form_label(form.image) }}
+            {{ form_widget(form.image, {'attr': {'class': 'form-control'}}) }}
+            {{ form_errors(form.image) }}
+        </div>
+        <div class="mb-3">
+            {{ form_label(form.categories) }}
+            {{ form_widget(form.categories, {'attr': {'class': 'form-select'}}) }}
+            {{ form_errors(form.categories) }}
+        </div>
+        <div class="mb-3">
+            {{ form_label(form.title) }}
+            {{ form_widget(form.title, {'attr': {'class': 'form-control'}}) }}
+            {{ form_errors(form.title) }}
+        </div>
+
+        <div class="mb-3">
+            {{ form_label(form.description) }}
+            {{ form_widget(form.description, {'attr': {'class': 'form-control'}}) }}
+            {{ form_errors(form.description) }}
+        </div>
+
+        <div class="mb-3">
+            {{ form_label(form.authorName) }}
+            {{ form_widget(form.authorName, {'attr': {'class': 'form-control'}}) }}
+            {{ form_errors(form.authorName) }}
+        </div>
+
+        <div class="mb-3">
+            {{ form_label(form.socialLink) }}
+            {{ form_widget(form.socialLink, {'attr': {'class': 'form-control'}}) }}
+            {{ form_errors(form.socialLink) }}
+        </div>
+
+        <button class="btn btn-primary" type="submit">Enregistrer</button>
+        <a href="{{ path('app_admin_event_index') }}" class="btn btn-secondary">Annuler</a>
+    {{ form_end(form) }}
+</div>
+{% endblock %}

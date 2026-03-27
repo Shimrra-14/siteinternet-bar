@@ -1,0 +1,40 @@
+{% extends 'base_admin.html.twig' %}
+
+{% block title %}Détail de la vidéo - {{ video.id }}{% endblock %}
+
+{% block body %}
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1 class="h3">Détail de la vidéo</h1>
+        <div>
+            <a href="{{ path('app_admin_video_index') }}">Retour à la liste</a>
+            <a href="{{ path('app_admin_video_edit', {id: video.id}) }}" class="btn btn-primary">Modifier</a>
+            {{ include('admin_video/_delete_form.html.twig', { video: video }) }}
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="row g-0">
+            {% if video.videoThumbnail %}
+                <div class="col-md-4 d-flex align-items-center justify-content-center">
+                    <img src="{{ asset('uploads/videos/thumbnails/' ~ video.videoThumbnail) }}" alt="Miniature {{ video.id }}" class="img-fluid rounded-start" style="max-height: 200px;">
+                </div>
+            {% endif %}
+            <div class="col">
+                <div class="card-body">
+                    <p class="card-text"><strong>ID :</strong> {{ video.id }}</p>
+                    <p class="card-text"><strong>Description :</strong> {{ video.videoDescription }}</p>
+                    <p class="card-text"><strong>Fichier :</strong> {{ video.videoFile }}</p>
+                    <p class="card-text"><strong>URL :</strong> 
+                        {% if video.videoUrl %}
+                            <a href="{{ video.videoUrl }}" target="_blank">{{ video.videoUrl }}</a>
+                        {% else %}
+                            <em>Aucune URL fournie</em>
+                        {% endif %}
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

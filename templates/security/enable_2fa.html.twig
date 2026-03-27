@@ -1,0 +1,21 @@
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Connexion</title>
+    <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+{% block title %}Activation de l'authentification à deux facteurs{% endblock %}
+
+{% block body %}
+<h1>Activation de l'authentification à deux facteurs</h1>
+
+<p>Scannez le QR code ci-dessous avec Google Authenticator ou un autre générateur de codes TOTP :</p>
+
+<img src="{{ qrCodeUrl }}" alt="QR Code pour Google Authenticator">
+
+<p>Si vous ne pouvez pas scanner le QR code, utilisez ce code secret :</p>
+<pre>{{ secret }}</pre>
+
+<p>Une fois que vous avez ajouté le compte à votre application, vous pourrez tester la connexion avec le code généré.</p>
+{% endblock %}

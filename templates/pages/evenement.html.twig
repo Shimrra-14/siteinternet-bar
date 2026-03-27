@@ -1,0 +1,63 @@
+	{% extends 'base.html.twig' %}
+
+{% block title %}
+	Evènement 
+{% endblock %}
+
+{% block stylesheets %}
+	{{ parent() }}
+	<link rel="stylesheet" href="{{ asset('css/evenement.css') }}">
+{% endblock %}
+
+{% block content %}
+    
+    <div class="evènement-container ">
+		<h1 class="title-e">Evènement</h1>
+    
+    <div class="swiper event-swiper">
+		<h2 class="title-evenement">evènement hebdomadaire</h2>
+		<p class="p-evenement">Lorem ipsum dolor sit amet, consectetur adipiscing 
+		elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+		<div class="swiper-wrapper">
+			{% for event in events %}
+				<div class="swiper-slide">
+					{% include 'partials/_event_card.html.twig' with { event: event } %}
+				</div>
+			{% endfor %}
+		</div>
+		<div class="swiper-pagination"></div>
+		<div class="swiper-button-prev"></div>
+		<div class="swiper-button-next"></div>
+	</div>
+</div>
+
+<div class="container-global-7">
+  <div class="small-container-7">
+    <div class="emote-container-3">
+
+      <div class="emote-item">
+        <i class="fa-brands fa-square-facebook"></i>
+      </div>
+
+      <div class="separator-vertical"></div>
+
+      <div class="emote-item">
+        <i class="fa-brands fa-square-instagram"></i>
+      </div>
+
+      <div class="separator-vertical"></div>
+
+      <div class="emote-item">
+        <i class="fa-solid fa-map-location-dot"></i>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+{% endblock %}

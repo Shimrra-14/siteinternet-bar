@@ -1,0 +1,1054 @@
+
+@media (max-width: 767.98px) {
+
+
+.home-container {
+  display: flex;
+  flex-direction: row; /* côte à côte */
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px;
+  flex-wrap: wrap; /* utile si ça ne rentre pas */
+}
+
+.home-left {
+  flex: 1 1 50%; /* prend 50% chacun */
+  max-width: 50%;
+}
+
+.home-right {
+  position: relative;
+  flex: 1 1 40%; /* prend 50% chacun */
+  max-width: 45%;
+  max-height: 280px;
+  display: flex;
+  justify-content: center;
+  top: 25px;
+}
+
+.home-left h1 {
+    font-size: 32px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.home-left .highlight {
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 12px;
+    color: #ccc;
+    margin-bottom: 30px;
+    text-align: start;
+}
+
+.button-controller {
+  position: relative;
+  display: flex;
+  flex-direction: column; /* côte à côte */
+  align-items: center;
+  gap: 21px;
+}
+
+.button {
+    width: 60px;
+    height: 40px;
+    border: 2px solid #d4b07a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d4b07a;
+    text-decoration: none;
+    font-size: 1.5rem;
+    border-radius: 4px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+  .icon-only {
+    display: inline-block;
+    font-size: 24px; /* ajuste selon ton besoin */
+    vertical-align: middle;
+  }
+
+  .text-only {
+    display: none;
+  }
+
+
+
+.image-wrapper {
+  position: relative; /* nécessaire si tu veux qu’elle reste à sa place par défaut */
+  z-index: 1;
+  width: 100%;
+  max-width: 170px; /* réduit selon besoin */
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.triangle-3 .triangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-top: 30px solid var(--triangle);  /* triangle noir en haut */
+  border-right: 30px solid transparent;
+  z-index: 2;
+}
+
+
+
+.image-wrapper-h {
+    position: absolute;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+    width: 100%;
+  max-width: 90px;
+}
+
+.image-wrapper-h img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.home-right-img {
+  display: flex;
+  justify-content: center;
+}
+
+.end-bar {
+  margin-top: 10px;
+    background-color: #3f5410;
+    color: white;
+    text-align: center;
+    font-size: 12px;
+    padding: 0px 1px 0px 1px;
+}
+
+}
+
+@media (min-width: 768px) {
+  .home-container {
+    display: flex;
+    flex-direction: row; /* côte à côte */
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 60px 80px;
+    flex-wrap: nowrap;
+  }
+
+  .home-left {
+    flex: 1;
+    max-width: 50%;
+  }
+
+  .home-left h1 {
+    font-size: 48px;
+    line-height: 1.3;
+    margin-bottom: 30px;
+    text-align: left;
+  }
+
+  .home-left .highlight {
+    font-weight: bold;
+    color: #d4b07a;
+  }
+
+  .subtitle {
+    font-size: 16px;
+    color: var(--subtile);
+    margin-bottom: 40px;
+    text-align: left;
+  }
+
+  .button-controller {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+  }
+
+.button {
+  padding: 30px 110px;
+    border: 2px solid #d4b07a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d4b07a;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 4px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+  .material-icons.icon-only {
+    display: none;
+  }
+
+
+  .home-right {
+    position: relative;
+    flex: 1;
+    max-width: 50%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .image-wrapper {
+    max-width: 430px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .image-wrapper img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .image-wrapper-h {
+    position: absolute;
+    bottom: -80px;
+    left: 0;
+    max-width: 245px;
+    z-index: 2;
+  }
+
+  .image-wrapper-h img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .end-bar {
+    margin-top: 60px;
+    background-color: #3f5410;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    padding: 10px 5px;
+  }
+}
+
+
+
+/* Mobile (swiper activé) */
+ @media (max-width: 767.98px) {
+  .title-evenement {
+    text-align: center;
+    font-family: 'Dancing script', sans-serif;
+    font-size: 32px;
+    color: var(--text-color-1);
+
+  }
+  .event-swiper {
+    overflow: hidden;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .swiper-wrapper {
+    display: flex;
+    padding-bottom: 16px;
+  }
+
+  .swiper-slide {
+    width: calc(50% - 10px); /* 2 cartes visibles */
+    box-sizing: border-box;
+    scroll-snap-align: start;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+  }
+
+  .event-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+
+  .event-content {
+    padding: 12px;
+  }
+
+  .event-title {
+    font-size: 12px;
+    color: #1a1a1a;
+  }
+
+      .event-badge {
+    padding: 2px 8px;
+    font-size: 4px;
+    margin: 2px;
+    border-radius: 10px;
+  }
+
+  .event-description {
+    font-size: 7px;
+     color: #1a1a1a;
+  }
+
+  .event-author {
+  text-align: center;
+  font-size: 10px;
+}
+
+.event-social-link a {
+  text-decoration: none;
+}
+
+  .event-social-link i {
+    font-size: 24px;
+    justify-content: center;
+    display: flex;
+  }
+
+}
+
+/* Desktop (swiper désactivé → grille horizontale) */
+@media (min-width: 768px) {
+
+    .title-evenement {
+    text-align: center;
+    font-family: 'Dancing script', sans-serif;
+    font-size: 70px;
+    color: var(--text-color-1);
+
+  }
+
+  .p-evenement {
+    text-align: center;
+    font-size: 16px;
+    color: var(--text-color);
+  }
+
+.event-swiper {
+  overflow: hidden;
+  padding: 0 12px;
+}
+
+.swiper-wrapper {
+  display: flex;
+  padding-bottom: 16px;
+}
+
+.swiper-slide {
+  box-sizing: border-box;
+  scroll-snap-align: start;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+.event-image-wrapper {
+  width: 100%;
+  max-width: 100%; /* rétrécit l’image */
+  margin: 0 auto;
+}
+
+.event-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  object-fit: cover;
+}
+
+.event-content {
+    padding: 34px;
+}
+
+.event-title {
+    font-family: 'Cairo', sans-serif;
+    font-size: 24px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    color: #1a1a1a;
+}
+
+.event-description {
+  color: #1a1a1a;
+}
+
+.event-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  color: #67792D;
+  background-color: #2ecc71;
+  border-radius: 14px;
+  opacity: 0.3;
+  font-size: 12px;
+  margin: 4px;
+}
+
+.event-author {
+  text-align: center;
+}
+
+.event-social-link a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #2ecc71;
+  text-decoration: none;
+  font-size: 14px;
+  justify-content: center;
+  font-family: 'Open Sans', sans-serif;
+
+}
+
+.event-social-link a:hover {
+  text-decoration: underline;
+}
+
+.event-social-link i {
+  font-size: 42px;
+}
+
+.event-author {
+  font-family: 'Poppins', sans-serif;
+}
+
+.event-swiper {
+  position: relative; /* ✅ essentiel pour les flèches */
+  overflow: hidden;
+  padding-left: 12px;
+  padding-right: 12px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.swiper-button-lock {
+  display: block !important;
+  opacity: 0.5; /* Optionnel, pour montrer que le bouton est désactivé visuellement */
+  pointer-events: auto; /* Assure que le bouton reste cliquable */
+}
+
+}
+
+
+
+
+@media (min-width: 768px) {
+
+.page-section {
+  position: relative;
+  max-width: 1600px;
+  margin: 0 auto;
+
+}
+
+.text-image {
+  position: absolute;
+  top: 20px;     /* distance du haut */
+  right: 100px;
+  max-width: 500px;
+  text-align: right;
+  font-family: sans-serif;
+  color: white;
+  z-index: 50;   /* au-dessus des images si besoin */
+}
+
+.t-carte {
+  font-family: "Dancing Script", sans-serif;
+  font-size: 70px;
+  color: var(--text-color-1);
+
+}
+
+.p-carte {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  color: var(--text-color);  
+}
+
+.btn-c {
+  display: inline-block;
+  padding: 30px 100px;
+  border: 2px solid #d4b07a;
+  color: var(--text-color);
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #333;
+}
+
+
+
+.container-global-1 {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 100px;
+  padding: 0 20px;
+}
+
+.image-container {
+  position: relative;
+  display: flex;
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  padding: 10px;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.small-images-container {
+  display: flex;
+  width: 100%;
+  max-width: 845px;
+  gap: 30px;
+  position: relative;
+  margin-left: auto;
+  z-index: 10;
+}
+
+.left-column,
+.right-column {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.right-column {
+  align-items: flex-start;
+  justify-content: flex-end;
+}
+
+.left-column .image-wrapper,
+.right-column .image-wrapper {
+  height: auto;
+  max-height: 300px;
+}
+
+.right-column .image-wrapper {
+  max-height: 400px;
+}
+
+.image-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  z-index: 1;
+  position: relative;
+}
+
+.main-image-wrapper {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 38vw;
+  max-width: 450px;
+  height: auto;
+  max-height: 650px;
+  z-index: 20;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+}
+
+.main-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Triangles */
+.triangle-1 .triangle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 0;
+  height: 0;
+  border-top: 90px solid var(--triangle);
+  border-left: 90px solid transparent;
+  z-index: 2;
+}
+
+.triangle-2 .triangle {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 0;
+  height: 0;
+  border-bottom: 90px solid var(--triangle);
+  border-left: 90px solid transparent;
+  z-index: 2;
+}
+
+.triangle-3 .triangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-top: 90px solid var(--triangle);
+  border-right: 90px solid transparent;
+  z-index: 2;
+}
+
+}
+
+/* ---------- Responsive Mobile ---------- */
+
+  @media (max-width: 767.98px) {
+ 
+
+  .t-carte {
+    display:none;
+  }
+
+  .text-image {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+
+  }
+
+  .btn-c {
+    width: 210px;
+    height: 60px;
+    border: 2px solid #d4b07a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d4b07a;
+    text-decoration: none;
+    font-size: 1.5rem;
+    border-radius: 4px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.p-carte {
+  margin-top: 20px;
+  font-family: "Poppins", sans-serif;
+  font-size: 9px;
+
+}
+ 
+ 
+    /* Masquer les colonnes d'images */
+ .container-global-1 {
+    display: none !important;
+  }
+
+
+
+
+  /* Afficher seulement l’image principale */
+  .main-image-wrapper {
+    position: relative; /* repasse en flux si besoin */
+    margin: 0 auto;
+    z-index: 10;
+    display: block;
+    max-width: 90vw;
+    max-height: none;
+  }
+
+  .main-image-wrapper img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
+  .image-container {
+    justify-content: center;
+  }
+}
+
+ @media (min-width: 768px) {
+
+.container-global-2 {
+  position: relative;
+  display: flex;
+  justify-content: center; /* centre horizontalement */
+  align-items: center;     /* centre verticalement */
+  margin-top: 100px;
+}
+
+
+
+.small-container-2 {
+  position: relative;
+  display: flex;
+  width: 1200px;
+  height: 700px;
+  padding: 10px;
+  box-sizing: border-box;
+  /* On enlève display:flex pour gérer position absolute des enfants */
+  overflow: visible;
+  
+}
+.image-wrapper-2 {
+  position: absolute;
+  width: 820px;
+  height: 550px;
+  right: 0px;
+  top: 0px;
+}
+
+.image-wrapper-2 img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  z-index: 1;
+  position: relative;
+}
+
+.page-section-2 {
+  position: absolute;
+  width: 580px;
+  height: 390px;
+  background-color: white;
+  box-sizing: border-box;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  bottom: 0px;
+  left: 0px;
+  z-index: 10;
+
+}
+
+.text-section {
+  margin-left: 30px;
+}
+
+.offre {
+  font-family: "Dancing Script", sans-serif;
+  font-size: 36px;
+  color: var(--text-color-1);
+}
+
+.happy {
+  font-family: "Poppins", sans-serif;
+  font-weight: bold;
+  font-size: 36px;
+  color: #1a1a1a;
+}
+
+.p-happy {
+  margin-top: 40px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  color: #1a1a1a;;
+}
+
+
+
+.container-global-3 {
+  display: flex;
+  margin-top: 100px;
+  justify-content: center;
+}
+
+.title-v {
+  text-align: center;
+  font-family: "Dancing Script", sans-serif;
+  font-size: 70px;
+}
+
+ }
+
+@media (max-width: 767.98px) {
+  .container-global-2,
+  .container-global-3
+  {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) {
+
+
+.container-global-4 {
+  position: relative;
+  display: flex;
+  justify-content: center; /* centre horizontalement */
+  align-items: center;     /* centre verticalement */
+  margin-top: 100px;
+}
+
+.small-container-4 {
+  display: flex;
+  max-width: 1200px;
+  width: 100%;
+  gap: 40px;
+  position: relative;
+}
+
+.left-column-4, .right-column-4 {
+  flex: 1;
+}
+
+.image-wrapper-4 {
+  position: relative;
+  max-width: 600px;
+  max-height: 450px;
+}
+
+.triangle-3 .triangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-top: 90px solid var(--triangle);  /* triangle noir en haut */
+  border-right: 90px solid transparent;
+  z-index: 2;
+}
+
+.title-l {  
+  font-family: "Dancing Script", sans-serif;
+  font-size: 70px;
+  text-align: start;
+}
+
+.title-l-2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 32px;
+  text-align: start;
+}
+
+.p-l {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  text-align: start;
+}
+
+
+.btn-container-4 {
+  position: relative;
+  margin: 10px 0 0 0;   /* supprime les 110px de chaque côté */
+  display: flex;
+  justify-content: flex-start; /* aligne à gauche */
+}
+
+
+.btn-l {
+    margin: 10px 0px 10px 0px;
+    padding: 10px 50px;
+    border: 2px solid #d4b07a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d4b07a;
+    text-decoration: none;
+    font-size: 1.5rem;
+    border-radius: 4px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.material-icons.icon-l {
+  display:none
+}
+
+}
+
+@media (max-width: 767.98px) { 
+
+.small-container-4 {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.title-l {  
+  font-family: "Dancing Script", sans-serif;
+  font-size: 32px;
+}
+
+.title-l-2 {
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+}
+
+.p-l {
+  font-family: "Poppins", sans-serif;
+  font-size: 9px;
+}
+
+.btn-container-4{
+  display: flex;
+  justify-content: center;
+  margin: 9px;
+}
+.btn-l {
+    padding: 10px 30px 10px 30px;
+    border: 2px solid #d4b07a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #d4b07a;
+    text-decoration: none;
+    font-size: 1.5rem;
+    border-radius: 4px;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.material-icons.icon-l {
+  font-size: 18px;
+}
+
+.text-l {
+  display: none;
+}
+
+.map-l {
+  max-width: 290px;
+  max-height: 140px;
+}
+
+.triangle-3 .triangle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-top: 30px solid #1a1a1a;  /* triangle noir en haut */
+  border-right: 30px solid transparent;
+  z-index: 2;
+}
+
+}
+
+ @media (min-width: 768px) {
+
+  .container-global-5 {
+    margin-top: 100px;
+  }
+
+  .text-container-5 {
+    text-align: center;
+  }
+
+  .title-p {
+    font-family: "Poppins", sans-serif;
+    font-size: 36px;
+  }
+
+  .p-alcool {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+  }
+
+  .emote-container {
+    display: flex;
+    justify-content: center; /* pour centrer horizontalement */
+    gap: 40px; /* espace entre les deux */
+    margin-top: 60px;
+  }
+
+  .emote-1, .emote-2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .icon-emote {
+    font-size: 45px;
+    padding: 20px;
+    border-radius: 50px;
+    border: 4px solid var(--text-color);
+  }
+
+  .separator {
+    display: flex;
+    position: relative;
+    top: 45px;
+    width: 20%;
+    border-top: 3px dotted #999;
+  }
+
+ }
+
+ @media (max-width: 767.98px) {
+
+.emote-container {
+  display: flex;
+  justify-content: center; /* pour centrer horizontalement */
+  gap: 40px; /* espace entre les deux */
+  margin-top: 60px;
+}
+
+.emote-1, .emote-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.title-p {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+}
+
+.p-alcool {
+  font-family: "Poppins", sans-serif;
+  font-size: 9px;
+  font-weight: normal;
+}
+
+.emote-p {
+  font-family: "Poppins", sans-serif;
+  font-size: 10px;
+}
+
+
+  .icon-emote {
+  font-size: 15px;
+  padding: 10px;
+  border-radius: 50px;
+  border: 4px solid var(--text-color);
+}
+
+.separator {
+  display: flex;
+  position: relative;
+  top: 45px;
+  width: 20%;
+  border-top: 3px dotted #999;
+}
+
+ }

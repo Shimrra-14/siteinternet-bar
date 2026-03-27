@@ -1,0 +1,64 @@
+{% extends 'base.html.twig' %}
+
+{% block title %} L'histoire {% endblock %}
+
+{% block stylesheets %}
+    {{ parent() }}
+    <link rel="stylesheet" href="{{ asset('css/histoire.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<div class="mobile-wrapper">
+<div class="histoire-container ">
+        <h1>Histoire</h1>
+        <div class="histoire-card">
+            <img src="{{ asset('images/rémi_thibault.png') }}" alt="Menu principal">
+        </div>
+<div class="decouvrir-card">
+
+      <div class="decouvrir-text">
+    <h3 class="decouv-title">Découvrir</h3>
+    <p class="p-decouvrir">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo. </p>
+</div>
+    <img src="{{ asset('images/decouvrir.png') }}" alt="Menu principal" class="img-decouv">
+</div>
+
+<div class="slideshow-container">
+<h3 class="avis-title">Les avis clients</h3>
+
+<div class="mySlides">
+  <q>I love you the more in that I believe you had liked me for my own sake and for nothing else</q>
+</div>
+
+<div class="mySlides">
+  <q>But man is not made for defeat. A man can be destroyed but not defeated.</q>
+</div>
+
+<div class="mySlides">
+  <q>I have not failed. I've just found 10,000 ways that won't work.</q>
+</div>
+
+</div>
+
+<div class="dot-container">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span> 
+</div>
+
+<div class="reserv-container">
+  <div class="reserv-text">
+    <h3 class="reserv-title">Réservation</h3>
+    <h2 class="reserv-h">We will Serve You Better</h2>
+    <p class="reserv-p">Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo </p>
+    <div class="btn-reserv-wrapper">
+      <a class="btn-reserv" href="/">réservez</a>
+    </div>
+  </div>
+  <div class="reserv-card">
+    <img src="{{ asset('images/histoire_reserv.png') }}" alt="Menu principal">
+  </div>
+</div>
+</div>
+{% endblock %}

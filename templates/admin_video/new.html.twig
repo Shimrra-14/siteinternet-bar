@@ -1,0 +1,39 @@
+{% extends 'base_admin.html.twig' %}
+
+{% block title %}Ajouter une Vidéo - Admin{% endblock %}
+
+{% block body %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h3">Ajouter une nouvelle vidéo</h1>
+    <a href="{{ path('app_admin_video_index') }}">Retour à la liste</a>
+</div>
+
+{{ form_start(form) }}
+    <div class="mb-3">
+        {{ form_label(form.videoDescription, 'Description de la vidéo') }}
+        {{ form_widget(form.videoDescription, { 'attr': {'class': 'form-control'} }) }}
+        {{ form_errors(form.videoDescription) }}
+    </div>
+
+    <div class="mb-3">
+        {{ form_label(form.videoUrl, 'URL de la vidéo') }}
+        {{ form_widget(form.videoUrl, { 'attr': {'class': 'form-control'} }) }}
+        {{ form_errors(form.videoUrl) }}
+    </div>
+
+    <div class="mb-3">
+        {{ form_label(form.videoFile, 'Fichier vidéo') }}
+        {{ form_widget(form.videoFile, { 'attr': {'class': 'form-control'} }) }}
+        {{ form_errors(form.videoFile) }}
+    </div>
+
+    <div class="mb-3">
+        {{ form_label(form.videoThumbnail, 'Image miniature') }}
+        {{ form_widget(form.videoThumbnail, { 'attr': {'class': 'form-control'} }) }}
+        {{ form_errors(form.videoThumbnail) }}
+    </div>
+
+    <button class="btn btn-success" type="submit">Ajouter</button>
+    <a href="{{ path('app_admin_video_index') }}" class="btn btn-secondary">Annuler</a>
+{{ form_end(form) }}
+{% endblock %}

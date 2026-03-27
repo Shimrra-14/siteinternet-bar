@@ -1,0 +1,357 @@
+/*version mobile section 1*/
+
+@media (max-width: 767.98px) {
+  .mobile-wrapper {
+    padding: 0 34px;
+    box-sizing: border-box;
+  }
+
+  .histoire-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .histoire-card {
+    margin-top: 80px;
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .histoire-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .decouv-title {
+    font-size: 36px;
+    margin-bottom: 0px;
+    font-family: "Dancing Script", sans-serif;
+  }
+
+  .p-decouvrir {
+    font-size: 7px;
+    margin: 16px auto 34px auto;
+    width: 160px;
+  }
+
+  .img-decouv {
+    max-width: 100%;
+  }
+}
+
+/* ========== VERSION DESKTOP section 1 ========== */
+@media (min-width: 768px) {
+
+      .histoire-card {
+    margin: 80px auto;
+    max-width: 1200px; /* taille plus grande que sur mobile */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .histoire-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .decouvrir-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 90px; /* espace entre image et texte */
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .img-decouv {
+    width: 100%;
+    max-width: 60%;
+    height: auto;
+  }
+
+    .decouvrir-text {
+    display: flex;
+    flex-direction: column; /* important */
+    justify-content: center;
+    max-width: 40%;
+    text-align: right;
+  }
+
+  .decouv-title {
+    font-size: 50px;
+    font-family: "Dancing Script", sans-serif;
+    margin-bottom: 0px;
+  }
+
+ .p-decouvrir {
+    font-size: 16px;
+    margin-top: 16px;
+    width: 100%;
+
+}
+
+}
+
+@media (max-width: 767.98px) {
+  .avis-title {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-family: "Dancing Script", sans-serif;
+    text-align: center;
+  }
+
+  .slideshow-container {
+    position: relative;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 20px 16px;
+  }
+
+  .mySlides {
+    display: none;
+    text-align: center;
+    font-size: 14px;
+    line-height: 22px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 10px;
+  }
+
+  q {
+    font-size: 14px;
+    line-height: 22px;
+    font-style: italic;
+  }
+
+  .dot-container {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px 0;
+  }
+
+  .dot {
+    cursor: pointer;
+    height: 10px;
+    width: 10px;
+    margin: 0 3px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+  }
+
+  .active,
+  .dot:hover {
+    background-color: #717171;
+  }
+}
+
+
+
+@media (min-width: 768px) {
+
+      .avis-title {
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-family: "Dancing Script", sans-serif;
+    text-align: center;
+  }
+  /* Slideshow container */
+  .slideshow-container {
+    position: relative;
+  }
+
+  /* Slides */
+  .mySlides {
+    display: none;
+    padding: 80px;
+    text-align: center;
+  }
+
+  /* The dot/bullet/indicator container */
+  .dot-container {
+    text-align: center;
+    padding: 20px;
+  }
+
+  /* The dots/bullets/indicators */
+  .dot {
+    cursor: pointer;
+    height: 15px;
+    width: 15px;
+    margin: 0 2px;
+    background-color: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    transition: background-color 0.6s ease;
+  }
+
+  /* Add a background color to the active dot/circle */
+  .active,
+  .dot:hover {
+    background-color: #717171;
+  }
+
+  /* Add an italic font style to all quotes */
+  q {
+    font-style: italic;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .reserv-container {
+    display: flex;
+    flex-direction: column; /* image + texte l’un sous l’autre */
+    align-items: center; /* centre horizontalement */
+    padding: 0 16px; /* petit padding latéral */
+    gap: 32px; /* espace entre texte et image */
+  }
+
+  .reserv-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .reserv-title {
+    font-size: 36px;
+    font-family: "Dancing Script", sans-serif;
+    margin-bottom: 16px;
+  }
+
+  .reserv-h {
+    font-size: 12px;
+    font-weight: 500; /* à ajuster si tu veux plus fin ou plus gras */
+    margin-bottom: 16px;
+  }
+
+  .reserv-p {
+    font-size: 9px;
+    margin: 0 auto 24px auto;
+    width: 284px;
+    line-height: 16px;
+  }
+
+  .btn-reserv-wrapper {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 32px;
+  }
+
+  .btn-reserv {
+    display: inline-block;
+    padding: 8px 24px;
+    border-radius: 4px;
+    background-color: white;
+    color: #333;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 1px solid #ccc;
+  }
+
+  .btn-reserv:hover {
+    background-color: #f5f5f5;
+    color: #000;
+  }
+
+  .reserv-card {
+    max-width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+
+  .reserv-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+  }
+}
+
+
+
+@media (min-width: 768px) {
+  .reserv-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 90px; /* même espacement que .decouvrir-card */
+    max-width: 1200px;
+    margin: 80px auto; /* même marge que .histoire-card */
+    padding: 0 20px; /* optionnel : un peu de padding latéral */
+  }
+
+  .reserv-text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 40%;
+    text-align: right;
+  }
+
+  .reserv-card {
+    max-width: 60%;
+  }
+
+  .reserv-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+  }
+
+  .reserv-title {
+    font-size: 50px;
+    font-family: "Dancing Script", sans-serif;
+    margin-bottom: 40px;
+  }
+
+  h2 {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 20px;
+  }
+
+  .reserv-p {
+    font-size: 14px;
+    margin: 0;
+    line-height: 22px;
+    width: 100%;
+  }
+
+  .btn-reserv-wrapper {
+    display: flex;
+    justify-content: right;
+    margin-top: 34px;
+  }
+
+  .btn-reserv {
+    display: inline-block;
+    padding: 12px 32px;
+    border-radius: 6px;
+    background-color: white;
+    color: #333;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: 1px solid #ccc;
+    text-align: center;
+  }
+
+  .btn-reserv:hover {
+    background-color: #f5f5f5;
+    color: #000;
+  }
+}
+

@@ -1,0 +1,259 @@
+.title-e {
+    text-align: center  ;
+}
+
+/* Mobile (swiper activé) */
+ @media (max-width: 767.98px) {
+
+      .title-evenement {
+    text-align: center;
+    font-family: 'Dancing script', sans-serif;
+    font-size: 32px;
+    color: var(--text-color-1);
+
+  }
+
+  .event-swiper {
+    overflow: hidden;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+.event-swiper p {
+    display: none;
+}
+  .swiper-wrapper {
+    display: flex;
+    padding-bottom: 16px;
+  }
+
+  .swiper-slide {
+    width: calc(50% - 10px); /* 2 cartes visibles */
+    box-sizing: border-box;
+    scroll-snap-align: start;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+  }
+
+  .event-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+
+  .event-content {
+    padding: 12px;
+  }
+
+  .event-title {
+    font-size: 12px;
+  }
+
+      .event-badge {
+    padding: 2px 8px;
+    font-size: 4px;
+    margin: 2px;
+    border-radius: 10px;
+  }
+
+  .event-description {
+    font-size: 7px;
+  }
+
+  .event-author {
+  text-align: center;
+  font-size: 10px;
+}
+
+.event-social-link a {
+  text-decoration: none;
+}
+
+  .event-social-link i {
+    font-size: 24px;
+    justify-content: center;
+    display: flex;
+    color: #67792D;
+  }
+
+  .swiper-pagination {
+    margin-top: 20px;
+  }
+
+  /* Conteneur global */
+.emote-container-3 {
+    margin-top: 20px;
+  display: flex;
+  flex-direction: row;   /* côte à côte */
+  justify-content: center;
+  align-items: center;
+  gap: 20px; /* pas de gap, on gère avec les séparateurs */
+}
+
+/* Icônes */
+.emote-item i {
+  font-size: 60px;
+  color: #67792D;
+  transition: color 0.3s ease;
+  margin: 0 15px; /* espace gauche/droite des icônes */
+}
+
+
+
+.emote-item i:hover {
+  color: #e67e22;
+}
+
+/* Séparateur vertical entre les icônes */
+.separator-vertical {
+  width: 2px;
+  height: 40px; /* hauteur du trait */
+  background: #ccc;
+}
+
+}
+
+/* Desktop (swiper désactivé → grille horizontale) */
+@media (min-width: 768px) {
+
+    .title-evenement {
+    text-align: center;
+    font-family: 'Dancing script', sans-serif;
+    font-size: 70px;
+    color: var(--text-color-1);
+
+  }
+
+.event-swiper {
+  overflow: hidden;
+  padding: 0 12px;
+}
+
+.swiper-wrapper {
+  display: flex;
+  padding-bottom: 16px;
+}
+
+.swiper-slide {
+  box-sizing: border-box;
+  scroll-snap-align: start;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+
+.event-image-wrapper {
+  width: 100%;
+  max-width: 100%; /* rétrécit l’image */
+  margin: 0 auto;
+}
+
+.event-image {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+  object-fit: cover;
+}
+
+.event-content {
+    padding: 34px;
+}
+
+.event-title {
+    font-family: 'Cairo', sans-serif;
+    font-size: 24px;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+
+.event-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  color: #67792D;
+  background-color: #2ecc71;
+  border-radius: 14px;
+  opacity: 0.3;
+  font-size: 12px;
+  margin: 4px;
+}
+
+.event-author {
+  text-align: center;
+}
+
+.event-social-link a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #2ecc71;
+  text-decoration: none;
+  font-size: 14px;
+  justify-content: center;
+  font-family: 'Open Sans', sans-serif;
+
+}
+
+.event-social-link a:hover {
+  text-decoration: underline;
+}
+
+.event-social-link i {
+  font-size: 42px;
+}
+
+.event-author {
+  font-family: 'Poppins', sans-serif;
+}
+
+.event-swiper {
+  position: relative; /* ✅ essentiel pour les flèches */
+  overflow: hidden;
+  padding-left: 12px;
+  padding-right: 12px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.swiper-button-lock {
+  display: block !important;
+  opacity: 0.5; /* Optionnel, pour montrer que le bouton est désactivé visuellement */
+  pointer-events: auto; /* Assure que le bouton reste cliquable */
+}
+
+
+/* Conteneur global */
+.emote-container-3 {
+  display: flex;
+  flex-direction: row;   /* côte à côte */
+  justify-content: center;
+  align-items: center;
+  gap: 80px; /* pas de gap, on gère avec les séparateurs */
+  margin-top: 50px;
+}
+
+/* Icônes */
+.emote-item i {
+  font-size: 110px;
+  color: #67792D;
+  transition: color 0.3s ease;
+  margin: 0 15px; /* espace gauche/droite des icônes */
+}
+
+
+
+.emote-item i:hover {
+  color: #e67e22;
+}
+
+/* Séparateur vertical entre les icônes */
+.separator-vertical {
+  width: 2px;
+  height: 80px; /* hauteur du trait */
+  background: #ccc;
+}
+
+}

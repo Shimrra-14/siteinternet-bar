@@ -1,0 +1,97 @@
+/* max-width: 460px */
+@media (max-width: 460px) {
+  .screen-460 {
+    /* place ici tes règles CSS spécifiques */
+  }
+}
+
+/* max-width: 575.98px (portrait phone) */
+@media (max-width: 575.98px) {
+  .portrait-phone {
+    /* règles CSS */
+  }
+}
+
+/* min-width: 576px and max-width: 767.98px (landscape phone) */
+@media (min-width: 576px) and (max-width: 767.98px) {
+  .landscape-phone {
+    /* règles CSS */
+  }
+}
+
+/* max-width: 767.98px (small screen) */
+@media (max-width: 767.98px) {
+  .small-screen {
+    /* règles CSS */
+  }
+}
+
+/* min-width: 768px and max-width: 991.98px (tablet) */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .tablet {
+    /* règles CSS */
+  }
+}
+
+/* max-width: 991.98px (medium screen) */
+@media (max-width: 991.98px) {
+  .medium-screen {
+    /* règles CSS */
+  }
+}
+
+/* min-width: 992px and max-width: 1199.98px (desktop) */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .desktop {
+    /* règles CSS */
+  }
+}
+
+/* max-width: 1199.98px (large screen) */
+@media (max-width: 1199.98px) {
+  .large-screen {
+    /* règles CSS */
+  }
+}
+
+/* min-width: 1200px and max-width: 1439.98px */
+@media (min-width: 1200px) and (max-width: 1439.98px) {
+  .screen-1200 {
+    /* règles CSS */
+  }
+}
+
+/* min-width: 1440px and max-width: 1599.98px */
+@media (min-width: 1440px) and (max-width: 1599.98px) {
+  .screen-1440 {
+    /* règles CSS */
+  }
+}
+
+/* max-width: 1400px */
+@media (max-width: 1400px) {
+  .screen-1400 {
+    /* règles CSS */
+  }
+}
+
+/* max-width: 1600px */
+@media (max-width: 1600px) {
+  .screen-1600 {
+    /* règles CSS */
+  }
+}
+
+/* max-width: 1800px */
+@media (max-width: 1800px) {
+  .screen-1800 {
+    /* règles CSS */
+  }
+}
+
+/* max-width: 1930px */
+@media (max-width: 1930px) {
+  .screen-1930 {
+    /* règles CSS */
+  }
+}

@@ -1,0 +1,32 @@
+{% if event.image %}
+  <div class="event-image-wrapper">
+    <img src="{{ asset('images/events/' ~ event.image) }}" alt="{{ event.nom }}" class="event-image"/>
+  </div>
+{% else %}
+  <div class="event-no-image">
+    <i class="bi bi-image no-image-icon"></i>
+  </div>
+{% endif %}
+<div class="event-content">
+  <h5 class="event-title">{{ event.title }}</h5>
+  {% if event.categories|length > 0 %}
+    <div class="event-categories">
+      {% for category in event.categories %}
+        <span class="event-badge">{{ category.name }}</span>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="event-categories">
+      <span class="event-badge">ÉVÉNEMENT</span>
+    </div>
+  {% endif %}
+  <p class="event-description">{{ event.description[:80] ~ '...' }}</p>
+  <div class="event-author-info">
+    <p class="event-author">{{ event.authorName }}</p>
+    <div class="event-social-link">
+      <a href="{{ event.socialLink starts with 'http' ? event.socialLink : 'https://instagram.com/' ~ event.socialLink|trim('@') }}" target="_blank" rel="noopener">
+        <i class="bi bi-instagram"></i>
+      </a>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,33 @@
+{% extends 'base_admin.html.twig' %}
+
+{% block title %}Détail de l'image - {{ image.id }}{% endblock %}
+
+{% block body %}
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h1 class="h3">Détail de l'image</h1>
+        <div>
+            <a href="{{ path('app_admin_image_index') }}">Retour à la liste</a>
+            <a href="{{ path('app_admin_image_edit', {id: image.id}) }}" class="btn btn-primary">Modifier</a>
+            {{ include('admin_image/_delete_form.html.twig', { image: image }) }}
+        </div>
+    </div>
+
+    <div class="card">
+        <div class="row g-0">
+            {% if image.path %}
+                <div class="col-md-4 d-flex align-items-center justify-content-center">
+                    <img src="{{ asset('uploads/images/' ~ image.path) }}" alt="Image {{ image.id }}" class="img-fluid rounded-start" style="max-height: 200px;">
+                </div>
+            {% endif %}
+            <div class="col">
+                <div class="card-body">
+                    <p class="card-text"><strong>ID :</strong> {{ image.id }}</p>
+                    <p class="card-text"><strong>Description :</strong> {{ image.description }}</p>
+                    <p class="card-text"><strong>Chemin fichier :</strong> {{ image.path }}</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

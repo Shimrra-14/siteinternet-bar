@@ -1,0 +1,37 @@
+{% extends 'base_admin.html.twig' %}
+
+{% block title %}Ajouter une Vidéo{% endblock %}
+
+{% block body %}
+<div class="container mt-4">
+    <h1 class="mb-4">Ajouter une nouvelle vidéo</h1>
+
+    {{ form_start(form) }}
+        <div class="mb-3">
+            {{ form_label(form.videoUrl, 'Lien de la vidéo (YouTube, Vimeo...)') }}
+            {{ form_widget(form.videoUrl, {'attr': {'class': 'form-control'}}) }}
+            {{ form_errors(form.videoUrl) }}
+        </div>
+
+        <div class="mb-3">
+            {{ form_label(form.videoFile, 'Fichier Vidéo') }}
+            {{ form_widget(form.videoFile, {'attr': {'class': 'form-control'}}) }}
+            {{ form_errors(form.videoFile) }}
+        </div>
+
+        <div class="mb-3">
+            {{ form_label(form.videoDescription, 'Description de la vidéo') }}
+            {{ form_widget(form.videoDescription, {'attr': {'class': 'form-control'}}) }}
+            {{ form_errors(form.videoDescription) }}
+        </div>
+
+        <div class="mb-3">
+            {{ form_label(form.videoThumbnail, 'Miniature') }}
+            {{ form_widget(form.videoThumbnail, {'attr': {'class': 'form-control'}}) }}
+            {{ form_errors(form.videoThumbnail) }}
+        </div>
+
+        <button class="btn btn-success">Enregistrer</button>
+    {{ form_end(form) }}
+</div>
+{% endblock %}

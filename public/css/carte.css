@@ -1,0 +1,56 @@
+/*version mobile*/
+
+@media (max-width: 767.98px) {
+
+    .title-m {
+        text-align: center;
+        margin-top: 80px;
+        font-size: 32px;
+    }
+
+    .menu-layout {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 34px;
+    }
+
+    .menu-card {
+        margin: 80px 34px;
+        max-width: 100%;
+        width: calc(100% - 68px); /* 100% moins les marges latérales */
+        display: flex;
+        justify-content: center;
+    }
+
+    .menu-card img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+}
+
+/* ========== VERSION DESKTOP ========== */
+@media (min-width: 768px) {
+
+    .menu-card {
+        margin: 80px auto;
+        max-width: 1200px; /* taille plus grande que sur mobile */
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .menu-card img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    h1 {
+        text-align: center;
+        margin-top: 100px;
+        font-size: 50px; /* agrandir le titre si besoin */
+    }
+}
+

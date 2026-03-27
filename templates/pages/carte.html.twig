@@ -1,0 +1,21 @@
+{% extends 'base.html.twig' %}
+
+{% block title %} {% trans %} La carte {% endtrans %} {% endblock %}
+
+{% block stylesheets %}
+    {{ parent() }}
+    <link rel="stylesheet" href="{{ asset('css/carte.css') }}">
+{% endblock %}
+
+{% block content %}
+    <div class="carte-container ">
+        <h1 class="title-m">menu</h1>
+        <!-- Carte menu principale (encadré orange) -->
+        <div class="menu-card">
+            <img src="{{ asset('images/block_carte1.png') }}" alt="Menu principal">
+        </div>
+        <div class="menu-card">
+            <img src="{{ asset('images/block_carte2.png') }}" alt="Menu principal">
+        </div>
+    </div>
+{% endblock %}

@@ -1,0 +1,65 @@
+{% extends 'base_admin.html.twig' %}
+
+{% block title %}Liste des Vidéos - Admin{% endblock %}
+
+{% block body %}
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1 class="h3">Vidéos du site</h1>
+    <a href="{{ path('app_admin_video_new') }}" class="btn btn-success">Ajouter une vidéo</a>
+</div>
+
+<table class="table table-hover table-bordered">
+    <thead class="table-dark">
+        <tr>
+            <th>ID</th>
+            <th>Aperçu</th>
+            <th>URL</th>
+            <th>Description</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for video in videos %}
+            <tr>
+                <td>{{ video.id }}</td>
+                <td>
+                    {% if video.videoThumbnail %}
+                        <img src="{{ asset('uploads/videos/thumbnails/' ~ video.videoThumbnail) }}" alt="Miniature {{ video.id }}" style="max-height: 60px;">
+                    {% else %}
+                        <span class="text-muted">Pas de miniature</span>
+                    {% endif %}
+                </td>
+                <td>
+                    {% if video.videoUrl %}
+                        <a href="{{ video.videoUrl }}" target="_blank">{{ video.videoUrl }}</a>
+                    {% else %}
+                        <span class="text-muted">Aucune URL</span>
+                    {% endif %}
+                </td>
+                <td>{{ video.videoDescription|default('') }}</td>
+                <td>
+                    <div class="d-flex align-items-center justify-content-center gap-1">
+                        <a href="{{ path('app_admin_video_edit', {id: video.id}) }}" class="btn btn-primary btn-sm">Modifier</a>
+                        {{ include('admin_video/_delete_form.html.twig', {video: video}) }}
+                    </div>
+                </td>
+            </tr>
+        {% else %}
+            <tr>
+                <td colspan="5" class="text-center">Aucune vidéo trouvée.</td>
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{# Flash messages #}
+{% for label, messages in app.flashes %}
+    {% for message in messages %}
+        <div class="alert alert-{{ label }} alert-dismissible fade show mt-3" role="alert">
+            {{ message }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    {% endfor %}
+{% endfor %}
+
+{% endblock %}
