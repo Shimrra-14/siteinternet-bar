@@ -130,7 +130,6 @@
   <h2 class="title-v">Nous découvvrir</h2>
   {% if video and video.videoFile %}
       <video class="video-d" controls max-width="1200" max-height="500">
-          <source src="{{ asset('images/uploads/videos/' ~ video.videoFile) }}" type="video/mp4">
           Votre navigateur ne supporte pas la lecture de la vidéo.
       </video>
   {% else %}
